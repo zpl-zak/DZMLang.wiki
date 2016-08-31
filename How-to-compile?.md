@@ -1,5 +1,5 @@
 # How to compile?
-DZMLang is primarily written under GNU/Linux, so other platforms aren't guaranteed to work.
+DZMLang is primarily written under GNU/Linux (Ubuntu), so other platforms aren't guaranteed to work.
 
 ## On GNU/Linux (Ubuntu)
 - Install required dependencies, **libreadline6-dev**.
