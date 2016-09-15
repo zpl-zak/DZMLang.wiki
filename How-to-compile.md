@@ -12,7 +12,7 @@ DZMLang is primarily written under GNU/Linux (Ubuntu Xenial 16.04), so other pla
  * `mkdir build` and `cd build` into it.
  * `cmake -G "Visual Studio 14 2015 Win64" ../` inside of the directory
  * Open your newly generated VS solution and compile it.
- * Don't forget to copy **std** folder into your target build directory!
+ * Don't forget to copy **std** folder into your target runtime directory!
 
 ## On Android host (c4droid g++ bionic)
  * Open app.cpp and compile.
