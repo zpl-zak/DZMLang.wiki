@@ -1,5 +1,5 @@
 # How to compile?
-DZMLang is primarily written under GNU/Linux (Ubuntu), so other platforms aren't guaranteed to work.
+DZMLang is primarily written under GNU/Linux (Ubuntu Xenial 16.04), so other platforms aren't guaranteed to work.
 
 ## On Linux and Mac OS X
  * Make sure you have the latest stable version of G++/clang++ compiler and cmake installed.
